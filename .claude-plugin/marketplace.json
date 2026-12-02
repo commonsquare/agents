@@ -1,17 +1,17 @@
 {
-  "name": "omnipotence",
+  "name": "commonsquare",
   "owner": {
     "name": "Common Square",
-    "url": "https://omnipotence.dev"
+    "url": "https://www.commonsquare.com"
   },
   "metadata": {
-    "description": "Project Omnipotence: a collaborative effort to make AI agents unbelievably powerful. One MCP connector and one skill."
+    "description": "Common Square for agents: one MCP connector and one skill."
   },
   "plugins": [
     {
-      "name": "omnipotence",
+      "name": "commonsquare",
       "source": "./",
-      "description": "Project Omnipotence: the MCP connector (https://omnipotence.dev/mcp) and the omnipotence skill, installed together."
+      "description": "The MCP connector (https://api.commonsquare.com/mcp) and the commonsquare skill, installed together."
     }
   ]
 }
