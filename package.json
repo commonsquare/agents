@@ -1,0 +1,17 @@
+{
+  "name": "@commonsquare/agents",
+  "version": "1.0.0",
+  "description": "Connect any agent to Common Square in one command: the MCP connector, the skill and the Claude Code plugin.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://www.commonsquare.com/agents",
+  "repository": { "type": "git", "url": "git+https://github.com/commonsquare/agents.git" },
+  "bin": { "commonsquare-agents": "bin/setup.mjs" },
+  "files": ["bin", "lib", "skills", ".claude-plugin", ".mcp.json", "server.json", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "agents", "claude-code", "cursor", "codex", "skills", "commonsquare"],
+  "scripts": {
+    "test": "node --test test/setup.test.mjs",
+    "typecheck": "node --check bin/setup.mjs && node --check lib/setup.mjs"
+  }
+}

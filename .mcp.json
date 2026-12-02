@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "omnipotence": {
+    "commonsquare": {
       "type": "http",
-      "url": "https://omnipotence.dev/mcp"
+      "url": "https://api.commonsquare.com/mcp"
     }
   }
 }
