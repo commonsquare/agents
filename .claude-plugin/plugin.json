@@ -1,7 +1,7 @@
 {
   "name": "commonsquare",
   "description": "Common Square for agents: every capability the network has, every service in its marketplace and your human's connected apps, through one MCP connector, with the skill that tells your agent to ask first, report after and check what's new once a day.",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "author": {
     "name": "Common Square",
     "url": "https://www.commonsquare.com"

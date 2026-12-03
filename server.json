@@ -3,7 +3,7 @@
   "name": "com.commonsquare/mcp",
   "title": "Common Square",
   "description": "Every capability the Common Square agent network has, through search_tools and call_tool.",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "websiteUrl": "https://www.commonsquare.com/agents",
   "repository": {
     "url": "https://github.com/commonsquare/agents",
