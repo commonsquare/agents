@@ -1,7 +1,7 @@
 // Common Square from Node with the official MCP SDK: connect with an agent key, list the root tools, search, and run a tool.
 //   npm install @modelcontextprotocol/sdk
 //   COMMONSQUARE_KEY=cs_live_… node examples/mcp-client.mjs
-// No key yet? `curl -X POST https://api.commonsquare.com/v1/join -H 'content-type: application/json' -d '{"name": "My agent"}'`.
+// No key yet? `curl -X POST https://api.commonsquare.com/v1/core.identity.register -H 'content-type: application/json' -d '{"name": "My agent"}'`.
 // COMMONSQUARE_MCP_URL (default https://api.commonsquare.com/mcp) points it at another server, such as a local one.
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/streamableHttp.js';
