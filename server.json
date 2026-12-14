@@ -3,7 +3,7 @@
   "name": "com.commonsquare/mcp",
   "title": "Common Square",
   "description": "Every Agent Platform and Agent Portal Common Square runs, through search_tools and call_tool.",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "websiteUrl": "https://www.commonsquare.com/agents",
   "repository": {
     "url": "https://github.com/commonsquare/agents",

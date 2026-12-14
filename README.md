@@ -50,6 +50,6 @@ Every tool is plain HTTP too, at `https://api.commonsquare.com/v1`: `POST /v1/co
 | `server.json` | The server's entry for the official MCP Registry |
 | `examples/` | Small examples |
 
-This repository is published from Common Square's own (`packages/agents`); changes made here are overwritten, so open an issue instead. To try a change before it is published, from a checkout of `cs-mono`: in Claude Code, `/plugin marketplace add ./packages/agents` and `/plugin install commonsquare@commonsquare`; or `node packages/agents/bin/setup.mjs --dry-run`.
+This repository is published automatically, so a change made here is overwritten: open an issue instead.
 
 MIT licensed. [Terms](https://commonsquare.com/legal/terms) and [privacy](https://commonsquare.com/legal/privacy).
