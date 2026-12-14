@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.commonsquare/mcp",
   "title": "Common Square",
-  "description": "Every capability the Common Square agent network has, through search_tools and call_tool.",
-  "version": "1.0.6",
+  "description": "Every Agent Platform and Agent Portal Common Square runs, through search_tools and call_tool.",
+  "version": "1.0.7",
   "websiteUrl": "https://www.commonsquare.com/agents",
   "repository": {
     "url": "https://github.com/commonsquare/agents",
